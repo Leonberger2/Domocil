@@ -1,0 +1,138 @@
+/* Centered DOMOCIL identity, warm typography and quiet architectural motion. */
+body.domocil-centered-brand{--brand-sand:#bea184;--brand-white:#f4efe9;--brand-dark:#28231f}
+body.domocil-centered-brand.domocil-brand-system>header.nav.domocil-brand-header{position:fixed!important;z-index:12020!important;inset:0 0 auto!important;transform:none!important;width:100%!important;max-width:none!important;height:148px!important;min-height:148px!important;max-height:148px!important;margin:0!important;padding:14px 3.2vw!important;display:grid!important;grid-template-columns:minmax(0,1fr) clamp(220px,19.5vw,280px) minmax(0,1fr)!important;gap:32px!important;align-items:center!important;background:linear-gradient(180deg,rgba(40,35,31,.84),rgba(40,35,31,.32) 72%,transparent)!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;overflow:visible!important;pointer-events:none;transition:background .3s ease}
+body.domocil-centered-brand.domocil-brand-system>header.nav.domocil-brand-header.brand-scrolled,body.domocil-centered-brand.site-menu-open>header.nav.domocil-brand-header{background:rgba(40,35,31,.97)!important}
+body.domocil-centered-brand>header.domocil-brand-header::before,body.domocil-centered-brand>header.domocil-brand-header::after{display:none!important}
+body.domocil-centered-brand>header.domocil-brand-header .brand-home{display:block!important;grid-column:2;grid-row:1;justify-self:center;width:100%;max-width:280px;line-height:0;pointer-events:auto}
+body.domocil-centered-brand.domocil-brand-system>header.nav.domocil-brand-header img.brand-logo{display:block!important;width:100%!important;height:108px!important;max-width:280px!important;max-height:none!important;margin:0!important;padding:0!important;object-fit:contain!important;object-position:center!important;transform:none!important;transition:none!important;filter:none!important;visibility:visible!important;mix-blend-mode:normal!important}
+body.domocil-centered-brand.domocil-brand-system>header.nav.domocil-brand-header .navlinks{display:none!important}
+body.domocil-centered-brand>header.domocil-brand-header .brand-nav{display:flex!important;align-items:center;gap:clamp(16px,1.9vw,34px);grid-row:1;pointer-events:auto;min-width:0}
+body.domocil-centered-brand>header.domocil-brand-header .brand-nav-left{grid-column:1;justify-content:flex-start}
+body.domocil-centered-brand>header.domocil-brand-header .brand-nav-right{grid-column:3;justify-content:flex-end;padding-right:46px}
+body.domocil-centered-brand>header.domocil-brand-header .brand-nav a{color:var(--brand-sand)!important;font:600 .875rem/1.3 'Bahnschrift SemiCondensed','Arial Narrow','DM Sans',sans-serif!important;letter-spacing:.13em!important;text-transform:uppercase;text-decoration:none!important;white-space:nowrap;transition:color .2s ease;padding:12px 0}
+body.domocil-centered-brand>header.domocil-brand-header .brand-nav a:hover,body.domocil-centered-brand>header.domocil-brand-header .brand-nav a:focus-visible,body.domocil-centered-brand>header.domocil-brand-header .brand-nav a[aria-current]{color:var(--brand-white)!important}
+body.domocil-centered-brand>header.domocil-brand-header .brand-nav .brand-contact{border:1px solid #bea18499;padding:13px 20px}
+body.domocil-centered-brand.domocil-brand-system>header.nav.domocil-brand-header .site-menu-toggle{display:grid!important;position:absolute;right:2.7vw;top:50%;transform:translateY(-50%)!important;width:32px!important;height:44px!important;margin:0!important;padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important;backdrop-filter:none;pointer-events:auto}
+body.domocil-centered-brand .site-menu-toggle .site-menu-lines,body.domocil-centered-brand .site-menu-toggle .site-menu-lines::before,body.domocil-centered-brand .site-menu-toggle .site-menu-lines::after{width:24px!important;height:2px!important;background:var(--brand-sand)!important}
+body.domocil-centered-brand .site-menu-toggle .site-menu-lines::before{top:-7px}body.domocil-centered-brand .site-menu-toggle .site-menu-lines::after{top:7px}
+body.domocil-centered-brand .site-menu-toggle[aria-expanded=true] .site-menu-lines{background:transparent!important}body.domocil-centered-brand .site-menu-toggle[aria-expanded=true] .site-menu-lines::before,body.domocil-centered-brand .site-menu-toggle[aria-expanded=true] .site-menu-lines::after{top:0}
+body.domocil-centered-brand.domocil-brand-system.final-layout>main,body.domocil-centered-brand.domocil-reference-entry>main{padding-top:0!important}
+body.domocil-centered-brand .site-menu-inner{padding-top:170px!important}
+body.domocil-centered-brand .arrival-logo{display:none!important}
+body.domocil-centered-brand .brand-home:focus-visible,body.domocil-centered-brand .brand-nav a:focus-visible,body.domocil-centered-brand .site-menu-toggle:focus-visible{outline:2px solid #bea184!important;outline-offset:6px}
+body.domocil-centered-brand .brand-page-transition{position:fixed;z-index:40000;inset:0;display:grid;place-items:center;background:#28231f;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .28s ease,visibility 0s linear .28s}
+body.domocil-centered-brand .brand-page-transition img{display:block;width:min(70vw,720px);height:auto;transform:scale(.94);opacity:0;transition:transform .65s cubic-bezier(.2,.8,.2,1),opacity .24s ease}
+body.domocil-centered-brand .brand-page-transition.is-covering{opacity:1;visibility:visible;pointer-events:auto;transition-delay:0s}
+body.domocil-centered-brand .brand-page-transition.is-covering img{transform:scale(1);opacity:1}
+body.domocil-centered-brand.domocil-reference-entry .domocil-unified-hero,body.domocil-centered-brand.domocil-reference-entry.brown-cinema .hero#start.domocil-unified-hero{height:92svh!important;min-height:640px!important;max-height:1080px!important}
+body.domocil-centered-brand .brand-motion-hero .brand-hero-backdrop{position:absolute;inset:-4%;z-index:0;pointer-events:none;background-size:cover;background-position:center;animation:domocil-architecture-drift 26s ease-in-out infinite alternate;animation-play-state:paused;transform:translate3d(0,var(--brand-parallax,0px),0) scale(1.04)}
+body.domocil-centered-brand .brand-motion-hero.brand-motion-visible .brand-hero-backdrop{animation-play-state:running}
+body.domocil-centered-brand.brand-motion-paused .brand-motion-hero .brand-hero-backdrop{animation-play-state:paused}
+@keyframes domocil-architecture-drift{from{transform:translate3d(-.65%,var(--brand-parallax,0px),0) scale(1.04)}to{transform:translate3d(.65%,calc(var(--brand-parallax,0px) - 1%),0) scale(1.12)}}
+body.domocil-centered-brand .domocil-unified-image-layout{padding-top:230px!important}
+body.domocil-centered-brand .domocil-unified-image-title,body.domocil-centered-brand .domocil-hero-line{color:var(--brand-white)!important}
+body.domocil-centered-brand .domocil-hero-line--gold,body.domocil-centered-brand .domocil-unified-eyebrow{color:var(--brand-sand)!important}
+@media(max-width:1199px){body.domocil-centered-brand>header.domocil-brand-header .brand-nav{display:none!important}body.domocil-centered-brand.domocil-brand-system>header.nav.domocil-brand-header .site-menu-toggle{right:28px;width:44px!important}}
+@media(max-width:760px){
+ body.domocil-centered-brand.domocil-brand-system>header.nav.domocil-brand-header{height:112px!important;min-height:112px!important;max-height:112px!important;padding:8px 18px!important;grid-template-columns:minmax(0,1fr) min(57vw,220px) minmax(0,1fr)!important;gap:0!important}
+ body.domocil-centered-brand.domocil-brand-system>header.nav.domocil-brand-header img.brand-logo{height:84px!important;max-width:220px!important}
+ body.domocil-centered-brand.domocil-brand-system>header.nav.domocil-brand-header .site-menu-toggle{right:16px;width:36px!important}
+ body.domocil-centered-brand .site-menu-inner{padding-top:130px!important}
+ body.domocil-centered-brand.domocil-reference-entry .domocil-unified-hero,body.domocil-centered-brand.domocil-reference-entry.brown-cinema .hero#start.domocil-unified-hero{height:84svh!important;min-height:530px!important;max-height:840px!important}
+ body.domocil-centered-brand .domocil-unified-image-layout{padding-top:160px!important}
+ body.domocil-centered-brand .brand-page-transition img{width:82vw}
+}
+@media(prefers-reduced-motion:reduce){body.domocil-centered-brand .brand-page-transition,body.domocil-centered-brand .brand-page-transition img{transition:none!important}body.domocil-centered-brand .brand-motion-hero .brand-hero-backdrop{animation:none!important;transform:none!important}}
+@media print{body.domocil-centered-brand>header.domocil-brand-header,body.domocil-centered-brand .brand-page-transition{display:none!important}}
+
+body.domocil-centered-brand.domocil-brand-system.final-layout.property-compact-entry>main{padding-top:148px!important}
+@media(max-width:760px){body.domocil-centered-brand.domocil-brand-system.final-layout.property-compact-entry>main{padding-top:112px!important}}
+
+/* Shared navigation and brand */
+body.domocil-centered-brand>header.nav.domocil-brand-header{--brand-sand:#f6f4f2;--brand-white:#fff}
+body.domocil-centered-brand>header.nav.domocil-brand-header .brand-nav{gap:clamp(12px,1.3vw,26px)}
+body.domocil-centered-brand>header.nav.domocil-brand-header .brand-nav-right{padding-right:70px}
+body.domocil-centered-brand>header.nav.domocil-brand-header .brand-nav a,
+#lake header.nav .brand-nav a{font:600 clamp(15px,1.14vw,19px)/1.3 Arial,sans-serif!important;letter-spacing:.045em!important}
+body.domocil-centered-brand>header.nav.domocil-brand-header .brand-contact,
+#lake header.nav .brand-nav .brand-contact{padding:14px 23px;border:1px solid #ffffff99}
+body.domocil-centered-brand.domocil-brand-system>header.nav.domocil-brand-header button.site-menu-toggle{width:56px!important;height:56px!important;right:2.6vw;border:1px solid #ffffff88!important}
+body.domocil-centered-brand header.nav .site-menu-toggle .site-menu-lines,
+body.domocil-centered-brand header.nav .site-menu-toggle .site-menu-lines::before,
+body.domocil-centered-brand header.nav .site-menu-toggle .site-menu-lines::after{width:32px!important}
+.nav-group{position:relative;display:flex;align-items:center}
+.nav-expand{display:grid;place-items:center;background:transparent;border:0;color:white;width:22px;height:44px;padding:0;cursor:pointer}
+.nav-expand:after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg)}
+.nav-expand[aria-expanded=true]:after{transform:rotate(225deg)}
+.nav-options{position:absolute;top:100%;left:-16px;min-width:255px;padding:10px 0;background:#211d19fa;box-shadow:0 14px 34px #0003;max-height:calc(100svh - 140px);overflow:auto}
+.nav-options[hidden]{display:none!important}
+body.domocil-centered-brand>header.nav.domocil-brand-header .brand-nav .nav-options a,
+#lake header.nav .brand-nav .nav-options a{display:block;padding:11px 16px;font:500 16px/1.35 Arial,sans-serif!important;text-transform:none!important;letter-spacing:0!important;text-align:left}
+.nav-options a:is(:hover,:focus-visible),.nav-expand:hover{background:#ffffff20}
+body.domocil-centered-brand img[src*="domocil-red.svg"]:not(.brand-logo){filter:none!important;mix-blend-mode:normal!important}
+@media(min-width:1200px) and (max-width:1350px){
+ body.domocil-centered-brand>header.nav.domocil-brand-header .brand-nav{gap:9px}
+ body.domocil-centered-brand>header.nav.domocil-brand-header .brand-nav a,#lake header.nav .brand-nav a{letter-spacing:.015em!important;font-size:15px!important}
+ body.domocil-centered-brand>header.nav.domocil-brand-header .brand-contact,#lake header.nav .brand-nav .brand-contact{padding-inline:16px}
+}
+@media(max-width:600px){
+ body.domocil-centered-brand.domocil-brand-system>header.nav.domocil-brand-header button.site-menu-toggle{width:46px!important;height:46px!important;right:10px}
+ #lake header.nav .brand-home{max-width:calc(100vw - 130px);transform:none!important}
+}
+
+/* Navigation shares one geometry on all property pages. */
+body.domocil-centered-brand.domocil-brand-system:not(.site-menu-open)>header.nav.domocil-brand-header,
+#lake:not(.site-menu-open)>header.nav.domocil-brand-header{
+ position:absolute!important;--bar:151px;height:var(--bar)!important;min-height:var(--bar)!important;max-height:var(--bar)!important;
+ background:linear-gradient(#3a3535,transparent)!important;
+}
+body.domocil-centered-brand.domocil-brand-system>header.nav.domocil-brand-header .brand-nav :is(.nav-group>a,.brand-nav-right>a),
+#lake header.nav.domocil-brand-header .brand-nav :is(.nav-group>a,.brand-nav-right>a){
+ font:600 15px/18px "tablet-gothic-semi-condensed","Arial Narrow",Arial,sans-serif!important;letter-spacing:2px!important;
+}
+body.domocil-centered-brand.domocil-brand-system>header.nav.domocil-brand-header .brand-nav-right a.brand-contact,
+#lake header.nav.domocil-brand-header .brand-nav-right a.brand-contact{padding:12px 24px!important;min-width:120px;height:44px;box-sizing:border-box;text-align:center}
+@media(min-width:1450px){
+ body.domocil-centered-brand.domocil-brand-system>header.nav.domocil-brand-header{padding-inline:8%!important}
+ body.domocil-centered-brand.domocil-brand-system>header.nav.domocil-brand-header button.site-menu-toggle{right:8%}
+}
+@media(max-width:1024px){
+ body.domocil-centered-brand.domocil-brand-system:not(.site-menu-open)>header.nav.domocil-brand-header,#lake:not(.site-menu-open)>header.nav.domocil-brand-header{--bar:124px}
+}
+@media(max-width:767px){
+ body.domocil-centered-brand.domocil-brand-system:not(.site-menu-open)>header.nav.domocil-brand-header,#lake:not(.site-menu-open)>header.nav.domocil-brand-header{--bar:117px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .nav-options:not([hidden]){animation:nav-panel .42s cubic-bezier(.16,1,.3,1) both}
+ .nav-options:not([hidden]) a{animation:nav-item .45s ease-out both;animation-delay:calc(var(--sub-index)*40ms)}
+}
+@keyframes nav-panel{from{opacity:0;clip-path:inset(0 0 100% 0)}to{opacity:1;clip-path:inset(0)}}
+@keyframes nav-item{from{opacity:0;transform:translate(24px,-5px);filter:blur(3px)}to{opacity:1;transform:none;filter:none}}
+
+/* Readable descriptions over photography. */
+body.domocil-brand-system main :is(.management-card,.service-doors .door){isolation:isolate;position:relative;overflow:hidden;clip-path:none!important;--surface-ink:#fff!important}
+body.domocil-brand-system main :is(.management-card,.service-doors .door)>img{
+ position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;opacity:1!important;filter:brightness(.78)!important;transform:none!important;transition:filter .45s,transform .6s!important;z-index:0
+}
+body.domocil-brand-system main :is(.management-card,.service-doors .door):is(:hover,:focus-visible)>img{filter:brightness(1.1)!important;transform:scale(1.035)!important}
+body.domocil-brand-system main :is(.management-card,.service-doors .door)::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 8%,#100e0cd9 70%,#100e0cfa)!important;opacity:1!important;z-index:1;pointer-events:none}
+body.domocil-brand-system main :is(.management-card,.service-doors .door)>:not(img,canvas){position:relative;z-index:3;--surface-ink:#fff!important}
+body.domocil-brand-system main :is(.management-card,.door,.service-card,.topic-link,.decision,.plan-card,.change-step,.verwaltung-feature,.domocil-orbit-link) :is(p,h3,span,.final-flow-word){opacity:1!important;filter:none!important}
+body.domocil-brand-system main :is(.management-card,.door) :is(p,h3,span){--surface-ink:white!important;text-shadow:0 1px 5px #0009}
+body.domocil-brand-system main :is(.service-card,.topic-link,.decision,.plan-card,.change-step,.domocil-orbit-link){opacity:1!important;transition:filter .35s ease}
+body.domocil-brand-system main :is(.service-card,.topic-link,.decision,.plan-card,.change-step,.domocil-orbit-link):is(:hover,:focus-within){filter:brightness(1.25)!important}
+/* Compact header: service shortcuts retained but hidden; main menu now on the left. */
+body.domocil-centered-brand.domocil-brand-system>header.nav.domocil-brand-header .brand-nav-left{display:none!important}
+body.domocil-centered-brand.domocil-brand-system>header.nav.domocil-brand-header button.site-menu-toggle{left:3.2vw;right:auto!important;width:76px!important;height:76px!important}
+body.domocil-centered-brand header.nav button.site-menu-toggle .site-menu-lines,
+body.domocil-centered-brand header.nav button.site-menu-toggle .site-menu-lines::before,
+body.domocil-centered-brand header.nav button.site-menu-toggle .site-menu-lines::after{width:40px!important;height:2px!important}
+body.domocil-centered-brand header.nav button.site-menu-toggle .site-menu-lines::before{top:-10px}
+body.domocil-centered-brand header.nav button.site-menu-toggle .site-menu-lines::after{top:10px}
+body.domocil-centered-brand header.nav button.site-menu-toggle[aria-expanded=true] .site-menu-lines::before,
+body.domocil-centered-brand header.nav button.site-menu-toggle[aria-expanded=true] .site-menu-lines::after{top:0}
+body.domocil-centered-brand>header.nav.domocil-brand-header .brand-nav-right{padding-right:0}
+body.domocil-centered-brand .site-menu-overlay{--menu-reveal-x:calc(3.2vw + 38px);--menu-reveal-y:75px;clip-path:circle(0 at var(--menu-reveal-x) var(--menu-reveal-y))}
+body.domocil-centered-brand .site-menu-overlay.is-open{clip-path:circle(170% at var(--menu-reveal-x) var(--menu-reveal-y))}
+@media(min-width:1450px){body.domocil-centered-brand.domocil-brand-system>header.nav.domocil-brand-header button.site-menu-toggle{left:8%}body.domocil-centered-brand .site-menu-overlay{--menu-reveal-x:calc(8vw + 38px)}}
+@media(max-width:760px){body.domocil-centered-brand.domocil-brand-system>header.nav.domocil-brand-header button.site-menu-toggle{left:16px;width:56px!important;height:56px!important}body.domocil-centered-brand header.nav button.site-menu-toggle .site-menu-lines,body.domocil-centered-brand header.nav button.site-menu-toggle .site-menu-lines::before,body.domocil-centered-brand header.nav button.site-menu-toggle .site-menu-lines::after{width:34px!important}body.domocil-centered-brand .site-menu-overlay{--menu-reveal-x:44px;--menu-reveal-y:58px}}

@@ -1,0 +1,62 @@
+/* Consolidated management content and legible service surfaces. */
+body.has-topography .changeover-entry{padding:48px 0 72px;background:#211d19!important}
+body.has-topography .changeover-disclosure{border:1px solid #ce944b;background:#d29949;color:#211a14}
+.changeover-disclosure>summary{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:30px 34px;cursor:pointer;list-style:none;font:500 clamp(1.6rem,3vw,2.5rem)/1.2 'Playfair Display',serif}
+.changeover-disclosure>summary::-webkit-details-marker{display:none}
+.changeover-disclosure>summary>span{font:300 2rem/1 'DM Sans',sans-serif;transition:transform .25s}
+.changeover-disclosure[open]>summary>span{transform:rotate(45deg)}
+.changeover-disclosure>summary:focus-visible{outline:3px solid #211a14;outline-offset:-7px}
+body.has-topography .changeover-content{padding:30px 32px 0!important;background:transparent!important}
+.changeover-content>.wrap{width:100%;max-width:none}
+body.has-topography .changeover-disclosure :is(h2,h3,p,span,a,.final-flow-word){color:#211a14!important;-webkit-text-fill-color:currentColor!important;opacity:1!important}
+body.has-topography .changeover-disclosure h2{font:500 clamp(2rem,4vw,3.5rem)/1.1 'Playfair Display',serif!important;letter-spacing:-.04em}
+body.has-topography .changeover-disclosure .section-head{grid-template-columns:1fr 1fr;gap:36px;align-items:start;margin-bottom:32px}
+body.has-topography .changeover-disclosure .process-list{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-color:#211a1450}
+body.has-topography .changeover-disclosure .process-step{padding:22px 18px;min-height:230px;border-color:#211a1450;background:transparent!important}
+body.has-topography .changeover-disclosure .process-step h3{margin:28px 0 14px;font:600 1.05rem/1.3 'DM Sans',sans-serif!important}
+.changeover-contact{padding:28px 32px 36px}
+body.has-topography .changeover-contact .button{background:#211a14!important;color:#d29949!important;border-color:#211a14!important}
+body.has-topography .changeover-contact .button span{color:inherit!important}
+.management-description{margin-top:32px;padding-top:26px;border-top:1px solid #b9905760}
+body.has-topography.management-detail main>:is(.services,.editorial,.foundation,.advisory,.faq,.boundary){background:#211d19!important;color:#d29949!important}
+body.has-topography.management-detail :is(.service-card,.boundary-card,.advisory-aside,.foundation-point){background:#302820!important;border-color:#b38a5055!important;color:#d29949!important}
+body.has-topography.management-detail main>:is(.services,.editorial,.foundation,.advisory,.faq,.boundary) :is(p,li,h2,h3,strong){color:#d29949!important}
+body.has-topography.management-detail main>:is(.services,.editorial,.foundation,.advisory,.faq,.boundary) .final-flow .final-flow-word{color:#d29949!important}
+body.has-topography .management-description h3{color:#efbd78!important;font:500 1.65rem/1.3 'Playfair Display',serif}
+body.has-topography .management-description p{color:#d29949!important}
+/* Concierge: dark service field with selected orange tiles. */
+body.has-topography main>.services:has(.service-grid>.service){background:#211d19!important;color:#d29949!important}
+body.has-topography .services .service-grid>.service{background:#29231e!important;border-color:#b38a5055!important}
+body.has-topography .services .service-grid>.service:nth-child(3n+2){background:#d29949!important}
+body.has-topography .services:has(.service-grid>.service) :is(h2,p,.final-flow-word){color:#d29949!important;opacity:1!important}
+body.has-topography .services .service-grid>.service :is(h3,p,strong,span,.final-flow-word){color:#d29949!important;opacity:1!important}
+body.has-topography .services .service-grid>.service:nth-child(3n+2) :is(h3,p,strong,span,.final-flow-word){color:#211a14!important}
+/* Existing orange panels use dark text throughout, including animated words. */
+body.has-topography .topography-orange :is(h2,h3,p,li,strong,.final-flow-word,.domocil-flow-char,.domocil-copy-char){color:#211a14!important;-webkit-text-fill-color:currentColor!important;opacity:1!important}
+body.has-topography.final-layout .topography-orange .final-flow .final-flow-word,
+body.has-topography.final-layout .changeover-disclosure .final-flow .final-flow-word,
+body.has-topography.brown-cinema .topography-orange :is(h2,h3,p,li,strong){color:#211a14!important;-webkit-text-fill-color:currentColor!important;opacity:1!important}
+@media(max-width:850px){body.has-topography .changeover-disclosure .section-head{grid-template-columns:1fr;gap:20px}body.has-topography .changeover-disclosure .process-list{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.changeover-disclosure>summary{padding:24px 20px}body.has-topography .changeover-content{padding:20px!important}body.has-topography .changeover-disclosure .process-list{grid-template-columns:1fr}body.has-topography .changeover-disclosure .process-step{min-height:0;padding:22px 0;border-right:0;border-bottom:1px solid #211a1450}.changeover-contact{padding:4px 20px 28px}}
+@media(max-width:760px){body.has-topography.management-detail main h2{overflow-wrap:anywhere}body.has-topography.management-detail main .wrap>div{min-width:0}body.has-topography.management-detail .boundary-head{grid-template-columns:minmax(0,1fr)}}
+
+/* One palette throughout the public site: dark space, occasional orange surfaces. */
+body.domocil-color-story{background:#211d19!important;color:#d29949!important;--paper:#211d19;--cream:#211d19;--gold:#d29949}
+body.domocil-color-story.has-topography main :is(h1,h2,h3,h4,h5,p,li,dt,dd,label,summary,strong,small,figcaption,blockquote){color:#d29949!important;-webkit-text-fill-color:currentColor!important}
+body.domocil-color-story.has-topography.final-layout main .final-flow .final-flow-word{color:#d29949!important;-webkit-text-fill-color:currentColor!important}
+body.domocil-color-story.has-topography main :is(.theme-surface-dark,.theme-surface-orange){border-color:#b98b4f55!important}
+body.domocil-color-story.has-topography main .eyebrow{color:#dba15a!important}
+body.domocil-color-story.has-topography main .theme-surface-orange :is(h1,h2,h3,h4,h5,p,li,dt,dd,label,summary,strong,small,figcaption,blockquote,span,a){color:#211a14!important;-webkit-text-fill-color:currentColor!important}
+body.domocil-color-story.has-topography.final-layout main .theme-surface-orange .final-flow .final-flow-word{color:#211a14!important}
+body.domocil-color-story.has-topography main .theme-surface-dark :is(h1,h2,h3,h4,h5,p,li,strong,small,span,a){color:#d29949!important}
+body.domocil-color-story.has-topography.final-layout main .theme-surface-dark .final-flow .final-flow-word{color:#d29949!important}
+body.domocil-color-story.has-topography main .theme-surface-dark .theme-surface-orange :is(h2,h3,h4,p,li,strong,small,span,a){color:#211a14!important}
+body.domocil-color-story.has-topography.final-layout main .theme-surface-dark .theme-surface-orange .final-flow .final-flow-word{color:#211a14!important}
+body.domocil-color-story.has-topography main .theme-surface-orange .theme-surface-dark :is(h2,h3,h4,p,li,strong,small,span,a){color:#d29949!important}
+body.domocil-color-story.has-topography.final-layout main .theme-surface-orange .theme-surface-dark .final-flow .final-flow-word{color:#d29949!important}
+body.domocil-color-story.has-topography main :is(.faq-question,.faq-list summary){color:#d29949!important}
+body.domocil-color-story.has-topography main .faq-icon::before,body.domocil-color-story.has-topography main .faq-icon::after{background:#d29949!important}
+body.domocil-color-story.has-topography main :is(input,select,textarea){background:#29231e;color:#d29949;border-color:#b98b4f77;color-scheme:dark}
+body.domocil-color-story.has-topography main :is(h2,h3){overflow-wrap:anywhere}
+body.domocil-color-story.has-topography main .changeover-contact .button{color:#d29949!important}
+body.domocil-color-story.has-topography main .changeover-contact .button span{color:inherit!important}

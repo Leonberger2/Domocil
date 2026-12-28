@@ -1,0 +1,69 @@
+body.architecture-system{--architecture-red:#ed3436}
+html.architecture-document{scroll-padding-top:0!important}
+body.architecture-system .architecture-faq-transition{height:clamp(120px,24svh,280px);margin:-1px 0;pointer-events:none}
+body.architecture-system.domocil-centered-brand>header.nav.domocil-brand-header{background:linear-gradient(180deg,#100e0cf2,#171411a3 52%,transparent)!important}
+body.architecture-system .architecture-hero{position:relative;isolation:isolate}
+body.architecture-system .architecture-hero :is(.hero-message,.domocil-unified-image-layout,.hero-copy,.ww-wrap){position:relative;z-index:5!important}
+body.architecture-system .offers-intro>.wrap{position:relative;z-index:5}
+body.architecture-system .architecture-hero-copy{border-left:2px solid #ed3436;padding-left:24px;color:#f6f4f2}
+body.architecture-system .architecture-hero-shade{position:absolute;inset:0;pointer-events:none;z-index:1;background:linear-gradient(180deg,#100e0cb8,transparent 36%),linear-gradient(90deg,#100e0c65,transparent 80%)}
+body.architecture-system .architecture-reading-unit{display:inline!important;font:inherit!important;line-height:inherit!important;letter-spacing:inherit!important;text-transform:inherit!important;margin:0!important;padding:0!important}
+body.architecture-system .administration-scroll-guide{position:fixed;inset:0;z-index:6;width:100%;height:100%;overflow:hidden;pointer-events:none;opacity:0}
+body.architecture-system .administration-scroll-guide path{stroke:#ed3436;stroke-width:2;stroke-linecap:butt;transition:none!important}
+body.architecture-system main>section:not(.architecture-hero):not(.domocil-unified-hero):not(.verwaltung-hero):not(.marketing-previous):not(.verwaltung-reserved),body#lake.architecture-system main>section:not(.architecture-hero):not(.intro-vision){padding-block:120px!important}
+body.architecture-system main [id]{scroll-margin-top:170px}
+body.architecture-system .architecture-tile-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;align-items:stretch}
+body.architecture-system .architecture-image-tile,body.architecture-system .architecture-image-tile.flow-light,body.architecture-system .architecture-image-tile.flow-dark{display:flex;flex-direction:column;min-width:0;background:#2c2621!important;color:#f6f4f2!important;border:1px solid #665d56;border-radius:4px;overflow:hidden;padding:0!important;margin:0!important;--surface-ink:#f6f4f2;--text:#f6f4f2;--muted:#c9c1ba}
+body.architecture-system .architecture-image-tile>.wrap{display:flex;flex-direction:column;width:100%!important;max-width:none!important;padding:0!important;gap:0}
+body.architecture-system .architecture-image-tile figure{order:-1;position:relative;margin:0!important;width:100%;height:255px!important;border:0;border-radius:0;overflow:hidden}
+body.architecture-system .architecture-image-tile figure img{display:block;width:100%!important;height:100%!important;object-fit:cover;filter:none!important;opacity:1!important;transform:none!important}
+body.architecture-system .architecture-tile-copy{padding:26px}
+body.architecture-system .architecture-image-tile>.wrap>:not(figure){margin-left:26px!important;margin-right:26px!important}
+body.architecture-system .architecture-image-tile>.wrap>h2{margin-top:26px!important}
+body.architecture-system .architecture-image-tile>.wrap>:last-child{margin-bottom:26px!important}
+body.architecture-system .architecture-image-tile h2{font:400 clamp(1.45rem,2.1vw,2rem)/1.3 'Playfair Display',Georgia,serif!important;letter-spacing:-.04em!important;margin:0 0 20px!important;color:inherit!important}
+body.architecture-system .architecture-image-tile h2>span{display:block;font:inherit!important;margin-top:8px;color:inherit!important}
+body.architecture-system .architecture-image-tile :is(p,li){font:400 1rem/1.8 'DM Sans',sans-serif!important;color:#c9c1ba!important}
+body.architecture-system .architecture-image-tile ul{margin:20px 0 0;padding-left:20px}
+body.architecture-system .architecture-image-tile .eyebrow{color:#ed3436!important;font-size:.75rem!important}
+body.architecture-system .care-service-stories{margin-top:75px}
+body.architecture-system .care-service-stories>h2{margin-bottom:38px}
+body.architecture-system .marketing-offers-link{display:flex;flex-wrap:wrap;gap:24px;align-items:center}
+body.architecture-system .architecture-link:hover{color:#ed3436}
+body.architecture-system main a:is(.button,.ww-button,.download-button,.signature-launch-button){display:inline-block!important;background:transparent!important;color:inherit!important;border:0!important;border-left:2px solid #ed3436!important;border-radius:0!important;padding:7px 0 7px 22px!important;text-decoration:underline!important;text-decoration-thickness:1px!important;text-underline-offset:7px!important;text-transform:none!important;letter-spacing:0!important;box-shadow:none!important;font:500 1rem/1.6 'DM Sans',sans-serif!important}
+body.architecture-system .architecture-faq-section,body#lake.architecture-system #faq.architecture-faq-section{display:block!important;background:#f6f4f2!important;background-image:none!important;color:#211d19!important;width:100%!important;max-width:none!important;margin:0!important;padding:120px 0!important;--surface-ink:#211d19!important}
+body.architecture-system .architecture-faq-section>.wrap{display:block!important;width:min(1160px,calc(100% - 64px))!important;margin:0 auto!important}
+body.architecture-system .architecture-faq-head,body#lake.architecture-system #faq .architecture-faq-head{display:grid!important;grid-template-columns:1.08fr 1fr!important;gap:8%!important;align-items:end!important;margin:0 0 50px!important}
+body.architecture-system .architecture-faq-head h2,body#lake.architecture-system #faq .architecture-faq-head h2{font:400 clamp(2.2rem,4vw,3.6rem)/1.16 'Playfair Display',Georgia,serif!important;letter-spacing:-.04em!important;margin:18px 0 0!important;color:inherit!important}
+body.architecture-system .architecture-faq-head p{font:400 1rem/1.8 'DM Sans',sans-serif!important;color:#625a53!important;margin:0!important}
+body.architecture-system .architecture-faq-head .eyebrow{display:block!important;color:#c82b30!important;font:600 .75rem/1.6 'DM Sans',sans-serif!important;letter-spacing:.13em!important;text-transform:uppercase}
+body.architecture-system .architecture-faq-section .faq-list{display:block!important;border-top:1px solid #b1a49a!important}
+body.architecture-system .architecture-faq-item{display:block!important;background:none!important;border:0!important;border-bottom:1px solid #b1a49a!important;margin:0!important;padding:0!important;color:#211d19!important}
+body.architecture-system .architecture-faq-item>.faq-question,body#lake.architecture-system #faq .architecture-faq-item>.faq-question{display:grid!important;grid-template-columns:36px 1fr 26px!important;align-items:center!important;gap:18px!important;list-style:none!important;width:100%!important;padding:25px 0!important;margin:0!important;border:0!important;background:none!important;color:#211d19!important;text-align:left!important;font:500 1rem/1.65 'DM Sans',sans-serif!important;cursor:pointer}
+body.architecture-system .architecture-faq-item>.faq-question::-webkit-details-marker{display:none}
+body.architecture-system .architecture-faq-item .faq-number{color:#c82b30!important;--surface-ink:#c82b30!important;font:500 .7rem/1.5 'DM Sans',sans-serif!important}
+body.architecture-system .architecture-faq-item .faq-question-text{display:block!important;font:inherit!important;letter-spacing:0!important}
+body.architecture-system .architecture-faq-item .faq-topic{display:block!important;color:#625a53!important;font:400 .7rem/1.6 'DM Sans',sans-serif!important;text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}
+body.architecture-system .architecture-faq-item .faq-icon{position:relative!important;display:block!important;box-sizing:border-box;width:24px!important;height:24px!important;border:1px solid #ed3436!important;border-radius:50%!important;background:none!important;transform:none!important;color:#ed3436!important;--surface-ink:#ed3436!important}
+body.architecture-system .architecture-faq-item .faq-icon::before,body.architecture-system .architecture-faq-item .faq-icon::after{content:''!important;position:absolute;left:50%;top:50%;width:9px;height:1px;background:#ed3436!important;transform:translate(-50%,-50%)}
+body.architecture-system .architecture-faq-item .faq-icon::after{transform:translate(-50%,-50%) rotate(90deg)}
+body.architecture-system .architecture-faq-item[open] .faq-icon::after{transform:translate(-50%,-50%)}
+body.architecture-system .architecture-faq-answer{display:block!important;max-height:none!important;height:auto!important;grid-template-rows:none!important;opacity:1!important;visibility:visible!important;margin:0!important;padding:0 45px 28px 54px!important;color:#625a53!important;background:none!important;overflow:visible!important}
+body.architecture-system .architecture-faq-answer p{font:400 1rem/1.8 'DM Sans',sans-serif!important;color:inherit!important;margin:0!important;max-width:920px}
+body.architecture-system .site-back-button.architecture-back-link{position:fixed;left:24px;bottom:24px;z-index:95;display:flex!important;align-items:center;gap:12px;padding:7px 0 7px 18px!important;background:transparent!important;background-image:none!important;border:0!important;border-left:2px solid #ed3436!important;border-radius:0!important;box-shadow:none!important;color:var(--architecture-back-ink,#f6f4f2)!important;--surface-ink:var(--architecture-back-ink,#f6f4f2)!important;text-transform:none!important;letter-spacing:0!important;font:500 .85rem/1.6 'DM Sans',sans-serif!important;cursor:pointer;min-height:0!important;min-width:0!important}
+body.architecture-system .site-back-button.architecture-back-link::before,body.architecture-system .site-back-button.architecture-back-link::after{display:none!important}
+body.architecture-system .architecture-back-link>span:first-child{color:#ed3436!important}
+body.architecture-system .architecture-back-link>span:last-child{border-bottom:1px solid currentColor;padding-bottom:4px}
+body.architecture-system.site-menu-open .site-back-button{display:none!important}
+body.architecture-system .site-menu-legal{display:flex;gap:25px;margin-top:35px;font-size:.85rem}
+body.architecture-system .site-menu-legal>a{border-bottom:1px solid currentColor;padding-bottom:5px}
+body.architecture-system footer>.wrap{flex-wrap:wrap}
+body.architecture-system footer nav{display:flex;flex-wrap:wrap!important;gap:14px 22px;max-width:100%;min-width:0}
+body#lake.architecture-system #start .home-hero-eyebrow{font:600 .75rem/1.6 'DM Sans',sans-serif!important;letter-spacing:.18em!important;color:#f6f4f2!important;margin:0 0 24px!important;text-transform:uppercase}
+body#lake.architecture-system #start .home-hero-title{line-height:1.15!important}
+body#lake.architecture-system #start .home-hero-caption{margin-top:24px!important}
+@media(max-width:850px){body.architecture-system .architecture-faq-head,body#lake.architecture-system #faq .architecture-faq-head{grid-template-columns:1fr!important;gap:25px!important}}
+@media(max-width:600px){body.architecture-system main>section:not(.architecture-hero):not(.domocil-unified-hero):not(.verwaltung-hero):not(.marketing-previous),body#lake.architecture-system main>section:not(.architecture-hero):not(.intro-vision){padding-block:72px!important}body.architecture-system .architecture-tile-grid{grid-template-columns:1fr;gap:24px}body.architecture-system .architecture-faq-section,body#lake.architecture-system #faq.architecture-faq-section{padding:72px 0!important}body.architecture-system .architecture-faq-section>.wrap{width:calc(100% - 36px)!important}body.architecture-system .architecture-faq-item>.faq-question,body#lake.architecture-system #faq .architecture-faq-item>.faq-question{grid-template-columns:25px 1fr 24px!important;gap:12px!important;font-size:.96rem!important}body.architecture-system .architecture-faq-answer{padding-left:37px!important;padding-right:0!important}body.architecture-system .site-back-button.architecture-back-link{left:16px;bottom:16px;font-size:.8rem!important}body.architecture-system .architecture-hero-copy{padding-left:24px}}
+
+/* Signature serif shared by all service tiles. */
+body.architecture-system :is(.management-card,.marketing-service-card,.architecture-image-tile) :is(h2,h3){font-family:'Playfair Display',Georgia,serif!important;font-weight:500!important;letter-spacing:-.055em!important}

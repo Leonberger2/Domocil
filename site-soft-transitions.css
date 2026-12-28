@@ -1,0 +1,28 @@
+/* Shared slow colour story: photograph → orange → dark → orange. */
+body.has-topography.domocil-brand-system.final-layout.soft-color-story>main{padding-top:0!important}
+body.has-topography.domocil-reference-entry.final-layout.soft-color-story main>.domocil-unified-hero{width:100%!important;height:110svh!important;min-height:110svh!important;max-height:none!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;background-size:cover!important;background-position:center!important;box-shadow:none!important}
+body.has-topography.final-layout.soft-color-story .domocil-unified-hero::before,body.has-topography.final-layout.soft-color-story .domocil-unified-hero::after{display:none!important}
+body.soft-color-story .domocil-unified-hero :is(.domocil-unified-image-layout,.domocil-hero-top-blend){display:none!important}
+body.has-topography.final-layout.soft-color-story .domocil-unified-hero .domocil-hero-blend{position:absolute;z-index:5!important;inset:auto 0 -1px!important;width:100%;height:78svh!important;background:linear-gradient(180deg,transparent 0%,#211d190c 18%,#211d1938 40%,#211d197d 62%,#211d19d4 79%,#211d19 93%,#211d19 100%)!important;pointer-events:none}
+body.has-topography.final-layout.soft-color-story main>.domocil-unified-intro{margin-top:-2px!important;padding-top:clamp(130px,16vw,250px)!important;padding-bottom:110px!important}
+body.soft-color-story .soft-story-container{background:transparent!important;border:0!important;padding:0!important}
+body.soft-color-story .soft-story-transition{position:relative;display:block;width:100%;height:clamp(320px,58svh,760px);margin:0;border:0;pointer-events:none;background:linear-gradient(180deg,#211d19,#f6f4f2)!important}
+body.soft-color-story .soft-story-transition.marketing-dark-to-orange{background:linear-gradient(180deg,#f6f4f2,#211d19)!important}
+body.has-topography.soft-color-story .soft-story-surface.wrap{width:100%!important;max-width:none!important;box-sizing:border-box;padding-left:max(24px,calc((100% - 1160px)/2))!important;padding-right:max(24px,calc((100% - 1160px)/2))!important;margin-left:0!important;margin-right:0!important}
+body.has-topography.final-layout.soft-color-story .soft-care-title{display:block;font:600 clamp(2rem,7vw,7rem)/1.08 'Playfair Display',serif!important;letter-spacing:-.055em!important;margin:0!important;max-width:100%;overflow-wrap:anywhere}
+body.has-topography.final-layout.soft-color-story .soft-care-title>span{display:block;font:inherit!important;text-transform:none!important}
+body.has-topography.final-layout.soft-color-story .soft-care-title>span+span{margin:1.15em 0 0 13%!important}
+body.has-topography.final-layout.soft-color-story .soft-care-title>span+span+span{margin-left:23%!important;font-size:.7em!important}
+body.has-topography.final-layout.soft-color-story.betreuung-neu .domocil-unified-intro-grid{display:block!important}
+body.has-topography.final-layout.soft-color-story .soft-reading-copy{max-width:960px;margin:clamp(110px,13vw,190px) 0 0 8%;padding-left:32px!important;border-left:2px solid #b75e42!important}
+body.has-topography.final-layout.soft-color-story .soft-reading-copy>p{font:500 clamp(1.5rem,2.8vw,2.8rem)/1.6 'Playfair Display',serif!important;letter-spacing:-.02em!important}
+body.soft-color-story .soft-reading-copy::before{display:none!important}
+body.has-topography.final-layout.soft-color-story .soft-reading-copy span{font:inherit!important;text-transform:none!important;letter-spacing:inherit!important}
+@media(max-width:600px){body.has-topography.final-layout.soft-color-story .soft-care-title{font-size:clamp(1.8rem,8.6vw,3rem)!important}body.has-topography.final-layout.soft-color-story .soft-care-title>span+span{margin-left:4%!important}body.has-topography.final-layout.soft-color-story .soft-care-title>span+span+span{margin-left:12%!important}body.has-topography.final-layout.soft-color-story .soft-reading-copy{margin-left:0;padding-left:22px!important}body.has-topography.final-layout.soft-color-story main>.domocil-unified-intro{padding-top:110px!important}}
+
+body.soft-color-story .soft-story-surface{margin-top:0!important;margin-bottom:0!important}
+
+body.has-topography.final-layout.soft-color-story .soft-story-surface{margin-top:0!important;margin-bottom:0!important}
+
+body.has-topography.final-layout.soft-color-story.betreuung-neu .domocil-unified-intro-grid{width:calc(100% - 48px)!important;max-width:1160px!important;margin:0 auto!important}
+@media(max-width:600px){body.has-topography.final-layout.soft-color-story.betreuung-neu .domocil-unified-intro-grid{width:calc(100% - 34px)!important}}

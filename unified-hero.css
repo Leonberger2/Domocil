@@ -1,0 +1,113 @@
+.domocil-unified-hero{
+  position:relative!important;
+  min-height:clamp(560px,72vh,760px)!important;
+  display:flex!important;
+  align-items:flex-end!important;
+  overflow:hidden!important;
+  padding:0!important;
+  isolation:isolate;
+  background-size:cover!important;
+  background-position:center!important;
+  filter:none!important;
+}
+.domocil-unified-hero::before{opacity:0!important;animation:none!important}
+.domocil-unified-hero::after{
+  content:""!important;
+  position:absolute!important;
+  z-index:2!important;
+  inset:0!important;
+  height:auto!important;
+  background:linear-gradient(90deg,rgba(24,19,16,.42) 0%,rgba(24,19,16,.17) 43%,rgba(24,19,16,.04) 76%),linear-gradient(180deg,rgba(24,19,16,.02) 48%,rgba(24,19,16,.38) 100%)!important;
+  pointer-events:none!important;
+}
+.domocil-unified-source,.hero-dawn-wash,.hero-window-light{display:none!important}
+.domocil-unified-image-layout{position:relative;z-index:5;width:min(1180px,calc(100% - 48px));margin:auto;padding:210px 0 78px}
+.domocil-unified-image-title{
+  max-width:930px;margin:0;color:#fff9f0!important;
+  font:500 clamp(3.7rem,7vw,7.3rem)/.91 "Playfair Display",serif!important;
+  letter-spacing:-.06em!important;text-wrap:balance;text-shadow:0 3px 26px rgba(18,13,10,.35)
+}
+.domocil-unified-hero-tagline{display:flex;align-items:center;gap:18px;max-width:950px;margin:26px 0 0;color:#fff8ef;font-size:.78rem;letter-spacing:.015em;text-shadow:0 2px 18px rgba(18,12,8,.55)}
+.domocil-unified-hero-tagline strong{font-weight:600}.domocil-unified-hero-tagline span{padding-left:18px;border-left:1px solid #b75e42;color:#efbd78}
+.hero#start .domocil-unified-image-title{max-width:1060px;font-size:clamp(3.2rem,6vw,6.35rem)!important}
+.domocil-scroll-hero-title{perspective:900px}
+.domocil-hero-line{display:block;overflow:visible;color:#fff9f0!important;clip-path:inset(0 100% 0 0);transition:clip-path 1.55s cubic-bezier(.16,1,.3,1)}
+.domocil-hero-line--gold{margin-top:.08em;margin-left:clamp(2.4rem,7vw,8.5rem);color:#e9ad5d!important;transition-delay:.62s}
+.domocil-hero-word{display:inline-block;white-space:nowrap}
+.domocil-hero-letter{display:inline-block;opacity:0;filter:blur(11px);transform:translate3d(-18px,38px,0) rotateX(28deg) scale(.92);transform-origin:50% 100%;transition:opacity .85s ease,filter 1.15s ease,transform 1.25s cubic-bezier(.16,1,.3,1),text-shadow 1.4s ease;transition-delay:calc(var(--hero-letter-index) * 32ms);text-shadow:0 0 28px rgba(255,213,149,.5)}
+.domocil-hero-line--gold .domocil-hero-letter{transition-delay:calc(650ms + var(--hero-letter-index) * 32ms)}
+.domocil-hero-copy-visible .domocil-hero-line{clip-path:inset(0 0 0 0)}
+.domocil-hero-copy-visible .domocil-hero-letter{opacity:1;filter:blur(0);transform:translate3d(0,0,0) rotateX(0) scale(1);text-shadow:0 0 0 rgba(255,213,149,0)}
+.domocil-unified-intro{position:relative;z-index:3;margin:0!important;padding:clamp(82px,10vw,138px) 0!important;background:#2a231e!important;color:#f5e9dc;border:0!important}
+.domocil-unified-intro-grid{width:min(1180px,calc(100% - 48px));margin:auto;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(330px,.72fr);gap:8%;align-items:center}
+.domocil-unified-intro-grid>*{min-width:0}
+.domocil-unified-eyebrow{margin:0 0 22px!important;color:#efbd78!important;font:700 .69rem/1.4 "DM Sans",sans-serif!important;letter-spacing:.18em!important;text-transform:uppercase}
+.domocil-unified-flow-title{--flow-offset:clamp(1.75rem,4.5vw,5.5rem);max-width:790px;margin:0;color:#fff8ef!important;font:500 clamp(3.25rem,5.7vw,6.15rem)/.93 "Playfair Display",serif!important;letter-spacing:-.058em!important;text-wrap:balance;perspective:900px}
+.domocil-unified-flow-title .domocil-flow-line{display:block;min-width:0}
+.domocil-unified-flow-title .domocil-flow-line:last-child{width:calc(100% - var(--flow-offset));margin-top:.1em;margin-left:var(--flow-offset);color:#efbd78!important}
+.domocil-flow-word{display:inline-block;white-space:nowrap}
+.domocil-flow-char{display:inline-block;opacity:.06;filter:blur(9px);transform:translate3d(-8px,22px,0) rotateX(18deg) scale(.95);transform-origin:50% 100%;text-shadow:0 0 24px rgba(239,189,120,.44);transition:opacity 1.05s ease,filter 1.3s ease,transform 1.35s cubic-bezier(.16,1,.3,1),text-shadow 1.5s ease;transition-delay:calc(var(--char-index) * 55ms)}
+.domocil-unified-intro.is-visible .domocil-flow-char{opacity:1;filter:blur(0);transform:translate3d(0,0,0) rotateX(0) scale(1);text-shadow:0 0 0 rgba(239,189,120,0)}
+.domocil-unified-copy{padding:7px 0 7px 30px;border-left:2px solid #b75e42}
+.domocil-unified-copy p{max-width:500px;margin:0;color:#f1e4d8!important;font:400 1rem/1.78 "DM Sans",sans-serif!important}
+.domocil-unified-link{display:inline-flex;align-items:center;margin-top:25px;padding:15px 19px;border:1px solid rgba(239,189,120,.7);color:#efbd78!important;font:700 .65rem/1 "DM Sans",sans-serif;letter-spacing:.09em;text-transform:uppercase;transition:.25s ease}
+.domocil-unified-link:hover{background:#d39a4a;color:#241d18!important;transform:translateY(-2px)}
+.intro-vision.domocil-unified-intro .intro-grid{width:min(1180px,calc(100% - 48px));margin:auto;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(330px,.72fr);gap:8%;align-items:center}
+.intro.intro-vision.domocil-unified-intro{width:min(1180px,calc(100% - 48px));display:grid!important;grid-template-columns:minmax(0,1.15fr) minmax(330px,.72fr)!important;gap:8%!important;align-items:center!important}
+.intro.intro-vision.domocil-unified-intro>*{min-width:0}
+.intro-vision.domocil-unified-intro .intro-copy,.intro-vision.domocil-unified-intro .intro-text{padding:7px 0 7px 30px;border-left:2px solid #b75e42}
+.intro-vision.domocil-unified-intro .intro-copy::before,.intro-vision.domocil-unified-intro .intro-text::before{display:none!important}
+.intro-vision.domocil-unified-intro .intro-copy p,.intro-vision.domocil-unified-intro .intro-text p{color:#f1e4d8!important;line-height:1.78!important}
+.intro-vision.domocil-unified-intro .intro-copy-panel{border-color:rgba(239,189,120,.28)!important;background:rgba(255,255,255,.025)!important}
+body.brown-cinema .hero#start.domocil-unified-hero::before{
+  display:block!important;opacity:1!important;z-index:1!important;
+  background:rgba(25,18,14,.7)!important;
+  animation:domocilDawn 5.6s cubic-bezier(.2,.72,.2,1) both!important
+}
+body.brown-cinema .hero#start.domocil-unified-hero::after{
+  inset:auto!important;left:63.5%!important;top:47%!important;
+  width:min(72vw,1080px)!important;height:auto!important;aspect-ratio:1!important;
+  border-radius:50%!important;opacity:0!important;
+  transform:translate(-50%,-50%) scale(.22) rotate(-9deg)!important;
+  background:radial-gradient(circle at center,rgba(255,255,239,1) 0 1.2%,rgba(255,230,154,.78) 2.8%,rgba(255,191,83,.36) 9%,rgba(255,174,68,.16) 20%,transparent 42%),repeating-conic-gradient(from 4deg,transparent 0 7deg,rgba(255,232,172,.19) 10deg,rgba(255,202,112,.055) 15deg,transparent 21deg 31deg)!important;
+  -webkit-mask-image:radial-gradient(circle,#000 0 11%,rgba(0,0,0,.96) 20%,rgba(0,0,0,.58) 42%,transparent 70%)!important;
+  mask-image:radial-gradient(circle,#000 0 11%,rgba(0,0,0,.96) 20%,rgba(0,0,0,.58) 42%,transparent 70%)!important;
+  mix-blend-mode:screen!important;filter:blur(10px) saturate(1.08)!important;
+  animation:domocilSunrise 5.2s cubic-bezier(.16,.82,.18,1) 1.15s both!important
+}
+body.brown-cinema .hero#start.domocil-unified-hero .hero-dawn-wash,
+body.brown-cinema .hero#start.domocil-unified-hero .hero-window-light{display:block!important}
+body.brown-cinema .hero#start.domocil-unified-hero .hero-dawn-wash{
+  background:radial-gradient(ellipse 46% 18% at 51% 53%,rgba(219,93,46,.2),transparent 72%),radial-gradient(circle at 63.5% 47%,rgba(255,226,156,.32),transparent 31%),linear-gradient(105deg,rgba(255,198,112,.08),rgba(255,244,213,.24))!important;
+  animation:domocilWarmWash 4.8s ease-out 1.7s both!important
+}
+body.brown-cinema .hero#start.domocil-unified-hero .hero-window-light{
+  animation:domocilWindowOn 5.2s ease-out .45s both!important
+}
+@media(max-width:850px){
+  .domocil-unified-intro-grid,.intro-vision.domocil-unified-intro .intro-grid,.intro.intro-vision.domocil-unified-intro{grid-template-columns:1fr!important;gap:44px!important}
+  .domocil-unified-copy,.intro-vision.domocil-unified-intro .intro-copy,.intro-vision.domocil-unified-intro .intro-text{max-width:640px}
+}
+@media(max-width:760px){
+  .domocil-unified-hero{min-height:620px!important;background-position:58% center!important}
+  .domocil-unified-image-layout{width:min(100% - 34px,560px);padding:155px 0 54px}
+  .domocil-unified-image-title{font-size:clamp(3rem,14vw,4.9rem)!important}
+  .domocil-hero-line--gold{margin-left:clamp(1.2rem,8vw,3rem)}
+  .domocil-unified-intro{padding:74px 0!important}
+  .domocil-unified-intro-grid,.intro-vision.domocil-unified-intro .intro-grid,.intro.intro-vision.domocil-unified-intro{width:min(100% - 34px,560px)}
+  .domocil-unified-flow-title{font-size:clamp(2.8rem,12vw,4.35rem)!important}
+  .domocil-unified-flow-title{--flow-offset:clamp(1rem,7vw,2.6rem)}
+  .domocil-unified-hero-tagline{display:block;max-width:96%;margin-top:20px;font-size:.7rem;line-height:1.5}.domocil-unified-hero-tagline span{display:block;margin-top:5px;padding-left:0;border-left:0}
+  .domocil-unified-copy,.intro-vision.domocil-unified-intro .intro-copy,.intro-vision.domocil-unified-intro .intro-text{padding-left:20px}
+  .domocil-unified-copy p{font-size:.94rem!important}
+  body.brown-cinema .hero#start.domocil-unified-hero::after{left:78%!important;top:43%!important;width:145vw!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .domocil-flow-char{opacity:1!important;filter:none!important;transition:none!important}
+  .domocil-hero-line{clip-path:none!important;transition:none!important}
+  .domocil-hero-letter{opacity:1!important;filter:none!important;transform:none!important;transition:none!important}
+  body.brown-cinema .hero#start.domocil-unified-hero::before,
+  body.brown-cinema .hero#start.domocil-unified-hero::after,
+  body.brown-cinema .hero#start.domocil-unified-hero .hero-dawn-wash,
+  body.brown-cinema .hero#start.domocil-unified-hero .hero-window-light{animation:none!important}
+}

@@ -1,0 +1,154 @@
+/* Gemeinsamer Einstieg nach der Exposé-Referenz. */
+body.domocil-reference-entry .domocil-unified-hero,
+body.domocil-reference-entry.brown-cinema .hero#start.domocil-unified-hero{
+  height:clamp(560px,72vh,760px)!important;
+  min-height:clamp(560px,72vh,760px)!important;
+  max-height:none!important;
+  width:100%!important;
+  margin:0!important;
+  background-size:cover!important;
+}
+body.domocil-reference-entry .domocil-unified-hero .domocil-hero-blend,
+body.domocil-reference-entry.brown-cinema .hero#start .domocil-hero-blend{
+  height:180px!important;
+  background:linear-gradient(180deg,transparent,#2a231e)!important;
+}
+body.domocil-reference-entry .domocil-unified-hero .domocil-hero-top-blend{
+  position:absolute;
+  z-index:5;
+  inset:-1px 0 auto;
+  height:180px;
+  background:linear-gradient(180deg,#2a231e,transparent);
+  pointer-events:none;
+}
+body.domocil-reference-entry > header.nav{
+  top:0!important;
+  height:132px!important;
+  width:100%!important;
+  max-width:none!important;
+  padding:0 24px!important;
+  box-sizing:border-box;
+  background:#2a231e!important;
+  margin:0!important;
+  min-height:132px!important;
+  max-height:132px!important;
+}
+body.domocil-reference-entry > header.nav .brand-logo{
+  width:255px!important;height:94px!important;max-width:none!important;
+  object-fit:contain!important;object-position:left center!important;
+  margin:0!important;padding:0!important;transform:none!important;
+}
+body.domocil-reference-entry > header.nav .site-menu-toggle{width:78px!important;height:78px!important;flex-shrink:0}
+body.domocil-reference-entry{background:#2a231e!important}
+body.domocil-reference-entry > main{padding-top:132px!important}
+body.domocil-reference-entry.site-menu-open > header.nav{
+  position:fixed!important;top:0!important;
+}
+body.domocil-reference-entry .domocil-unified-intro{
+  width:100%!important;
+  max-width:none!important;
+  margin:0!important;
+  padding:80px 0 110px!important;
+  background:#2a231e!important;
+}
+body.domocil-reference-entry .domocil-unified-intro::before{display:none!important}
+body.domocil-reference-entry .domocil-unified-intro-grid{
+  width:calc(66.6667% - 24px)!important;
+  max-width:none!important;
+  margin-left:33.3333%!important;
+  margin-right:24px!important;
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr)!important;
+  gap:36px!important;align-items:start;
+}
+body.domocil-reference-entry .domocil-unified-copy{max-width:600px}
+body.domocil-reference-entry .domocil-unified-flow-title{
+  font:500 clamp(3.35rem,5.9vw,6.35rem)/.94 "Playfair Display",serif!important;
+  letter-spacing:-.058em!important;
+}
+body.domocil-reference-entry .domocil-reference-copy{
+  position:relative;padding:7px 0 7px 34px!important;border-left:0!important;
+}
+body.domocil-reference-entry .domocil-reference-copy::before{
+  content:"";display:block!important;position:absolute;left:0;top:7px;bottom:7px;
+  width:2px;height:auto!important;background:#b75e42!important;
+  transform:scaleY(var(--copy-line-progress,0));transform-origin:top;
+  box-shadow:0 0 14px rgba(183,94,66,.22);animation:none!important;
+}
+body.domocil-reference-entry .domocil-reference-copy::after{display:none!important}
+body.domocil-reference-entry .domocil-reference-copy p{
+  font:400 1rem/1.78 "DM Sans",sans-serif!important;
+}
+@media(max-width:850px){
+  body.domocil-reference-entry .domocil-unified-intro-grid{width:calc(100% - 48px)!important;margin-left:24px!important;grid-template-columns:1fr!important;gap:44px!important}
+}
+@media(max-width:760px){
+  body.domocil-reference-entry .domocil-unified-hero,
+  body.domocil-reference-entry.brown-cinema .hero#start.domocil-unified-hero{height:62svh!important;min-height:360px!important;max-height:600px!important}
+  body.domocil-reference-entry > header.nav{height:104px!important;min-height:104px!important;max-height:104px!important;width:100%!important;padding:0 17px!important}
+  body.domocil-reference-entry > header.nav .brand-logo{width:200px!important;height:74px!important}
+  body.domocil-reference-entry > header.nav .site-menu-toggle{width:66px!important;height:66px!important}
+  body.domocil-reference-entry > main{padding-top:104px!important}
+  body.domocil-reference-entry .domocil-unified-intro{padding:64px 0 74px!important}
+  body.domocil-reference-entry .domocil-unified-intro-grid{width:calc(100% - 34px)!important;margin-left:17px!important;margin-right:17px!important}
+  body.domocil-reference-entry .domocil-unified-flow-title{font-size:clamp(2.75rem,12vw,4.3rem)!important}
+  body.domocil-reference-entry .domocil-reference-copy{padding-left:22px!important}
+}
+
+/* Vollbildausschnitt: Zeppelin und Sonne bleiben unterhalb des oberen Verlaufs. */
+body.domocil-reference-entry.brown-cinema .hero#start.domocil-unified-hero{
+  background-position:50% 20%!important;
+}
+body.domocil-reference-entry.brown-cinema .hero#start.domocil-unified-hero::after,
+body.domocil-reference-entry.brown-cinema .hero#start .hero-dawn-wash,
+body.domocil-reference-entry.brown-cinema .hero#start .hero-window-light{display:none!important}
+body.domocil-reference-entry .domocil-sunlight{
+  position:absolute;z-index:3;width:clamp(170px,22vw,390px);aspect-ratio:1;
+  transform:translate(-50%,-50%);pointer-events:none;mix-blend-mode:screen;
+  background:radial-gradient(circle,rgba(255,247,202,.85),rgba(255,204,106,.24) 12%,rgba(255,185,75,.08) 35%,transparent 68%);
+  animation:reference-sunrise 5s ease-out both;
+}
+@keyframes reference-sunrise{
+  from{opacity:0;transform:translate(-50%,-50%) scale(.3)}
+  to{opacity:.8;transform:translate(-50%,-50%) scale(1)}
+}
+body.domocil-reference-entry.betreuung-neu .betreuung-title{
+  font:500 clamp(3.35rem,5.9vw,6.35rem)/.94 "Playfair Display",serif!important;
+  letter-spacing:-.058em!important;
+}
+body.domocil-reference-entry.betreuung-neu .betreuung-title span+span{margin-left:0!important;color:#bcb0a5}
+@media(max-width:760px){body.domocil-reference-entry.betreuung-neu .betreuung-title{font-size:clamp(2.75rem,12vw,4.3rem)!important}}
+@media(prefers-reduced-motion:reduce){body.domocil-reference-entry .domocil-sunlight{animation:none;opacity:.8}}
+
+/* Durchgehende Bildfläche und dieselbe Hover-Bewegung wie Verwaltung. */
+body.domocil-reference-entry .service-doors .door{
+  isolation:isolate;opacity:1!important;transform:none!important;
+  translate:none!important;filter:none!important;
+}
+body.domocil-reference-entry .service-doors .door::before{display:none!important}
+body.domocil-reference-entry .service-doors .door::after{
+  content:"";position:absolute;z-index:1!important;inset:0!important;
+  width:100%!important;height:100%!important;
+  background:linear-gradient(180deg,rgba(34,28,24,.08) 15%,rgba(34,28,24,.95) 88%)!important;
+  pointer-events:none;
+}
+body.domocil-reference-entry .service-doors .door img{
+  position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+  object-fit:cover;transform:scale(1)!important;
+  filter:sepia(.25) saturate(.72) brightness(.58)!important;
+  transition:transform .8s cubic-bezier(.2,.8,.2,1),filter .6s ease!important;
+}
+body.domocil-reference-entry .service-doors .door:hover img,
+body.domocil-reference-entry .service-doors .door:focus-within img{
+  transform:scale(1.045)!important;
+  filter:sepia(.12) saturate(.9) brightness(.74)!important;
+}
+body.domocil-reference-entry .service-doors .door .door-copy{
+  z-index:2!important;background:transparent!important;
+}
+@media(prefers-reduced-motion:reduce){
+  body.domocil-reference-entry .service-doors .door img{transition:none!important}
+}
+@media(prefers-reduced-motion:reduce){
+  body.domocil-reference-entry .domocil-reference-copy::before{transform:scaleY(1)}
+}

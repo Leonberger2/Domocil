@@ -1,0 +1,87 @@
+/* The marketing page uses the same management type scale and colour transitions. */
+body.marketing-flow{--ink:#211d19;background:#211d19;font-family:'DM Sans','Segoe UI',sans-serif}
+body.marketing-flow main>.marketing-section{width:100%;margin:0;padding:32px 0;border:0;border-radius:0;box-shadow:none}
+body.marketing-flow main>.flow-dark{background:#211d19;color:#f6f4f2;--text:#f6f4f2;--muted:#c7baae;--sand:#d8b48e;--line:#665548}
+body.marketing-flow main>.flow-light{background:#f6f4f2;color:#211d19;--text:#211d19;--muted:#625a53;--sand:#895c30;--line:#b1a49a}
+body.marketing-flow main :is(h1,h2,h3){font-family:'Playfair Display',Georgia,serif;font-weight:400;letter-spacing:-.04em;line-height:1.2}
+body.marketing-flow main .marketing-section h2{color:var(--text);font-size:clamp(2rem,4vw,3.35rem);margin:0 0 26px;overflow-wrap:anywhere;hyphens:auto}
+body.marketing-flow main .marketing-section h3{color:var(--text);font-size:clamp(1.3rem,2.1vw,2rem);margin:0 0 18px}
+body.marketing-flow main .marketing-section :is(p,li){color:var(--muted);font-size:1rem;line-height:1.8}
+body.marketing-flow main .marketing-section :is(strong,b){color:var(--text)}
+body.marketing-flow .marketing-section .eyebrow{font-size:.875rem;letter-spacing:.13em;color:var(--sand)}
+.marketing-photo-hero .hero-message{padding-top:32svh;padding-bottom:300px}
+.marketing-photo-hero .hero-message .eyebrow{font:600 .875rem/1.5 'DM Sans',sans-serif;color:#f1d0ad;letter-spacing:.13em;text-transform:uppercase;margin-bottom:25px}
+.marketing-photo-hero .hero-message h1{max-width:1100px}
+body.marketing-flow main .marketing-opening{padding-top:65px}
+.marketing-line{display:block}
+.marketing-prose{max-width:800px;margin:32px 0 0}
+.marketing-stock{margin-top:52px}
+.marketing-premium-slot{margin-top:30px}
+body.marketing-flow main .featured-package{display:grid;grid-template-columns:1fr 1.15fr;padding:0;border:1px solid var(--line);border-radius:5px;overflow:hidden;background:transparent;box-shadow:none}
+.featured-package .marketing-premium-visual{margin:0;min-height:450px;position:relative}
+.featured-package .marketing-premium-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.featured-package .marketing-premium-content{padding:32px}
+.package-label{font-size:.875rem;letter-spacing:.12em;text-transform:uppercase;color:var(--sand)}
+body.marketing-flow main .featured-package h3{margin-top:20px}
+.featured-package ul,.signature-launch ul{margin:24px 0;padding-left:22px}
+.featured-package li,.signature-launch li{padding-left:4px;margin-bottom:8px}
+.featured-package .button,.signature-launch-button{display:inline-block;font:600 .95rem/1.5 'DM Sans',sans-serif;color:#211d19;background:#dcb181;border:0;border-radius:4px;padding:14px 22px;text-transform:none;text-align:center}
+.marketing-announcement{margin-top:52px!important;margin-bottom:0!important}
+.marketing-stage{max-width:1000px}
+.marketing-signature-slot{margin-top:34px}
+.signature-launch{max-width:1000px}
+.marketing-static-logo{margin-bottom:26px}
+.marketing-static-logo img{display:block;width:180px;height:auto}
+.signature-launch-copy h3>span{display:block}
+.signature-launch-action{margin-top:26px}
+body.marketing-flow .marketing-card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+body.marketing-flow.domocil-brand-system main .marketing-service-card.management-card{display:flex;flex-direction:column;position:relative;min-height:0;border:1px solid #665548;border-radius:4px;padding:0;background:#2c2621;color:#f6f4f2;overflow:hidden;--text:#f6f4f2;--muted:#c7baae;--sand:#d8b48e}
+body.marketing-flow.domocil-brand-system main .marketing-service-card.management-card .management-card-media{display:block;position:relative;inset:auto;z-index:0;height:255px;width:100%;flex-shrink:0;overflow:hidden}
+body.marketing-flow.domocil-brand-system main .marketing-service-card.management-card .management-card-media img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;transform:scale(1)!important}
+body.marketing-flow.domocil-brand-system main .marketing-service-card.management-card:is(:hover,:focus-visible,.is-in-view) .management-card-media img{transform:scale(1.035)!important}
+body.marketing-flow.domocil-brand-system main .marketing-service-card.management-card::after{display:none!important}
+body.marketing-flow.domocil-brand-system main .marketing-service-card.management-card .marketing-card-copy{display:block;position:relative;inset:auto;transform:none;padding:24px!important;width:100%;background:transparent;z-index:1}
+body.marketing-flow.domocil-brand-system main .marketing-service-card.management-card h3{margin-bottom:0;color:#f6f4f2}
+body.marketing-flow main .marketing-properties>.wrap{margin-bottom:32px}
+.marketing-properties .portfolio>.wrap{width:min(1160px,calc(100% - 64px));margin:auto}
+.marketing-properties .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.marketing-properties .card{display:block;min-width:0;border:1px solid var(--line);border-radius:4px;overflow:hidden;color:var(--text);background:transparent}
+.marketing-properties .card-image{height:300px;overflow:hidden}
+.marketing-properties .card-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.marketing-properties .card:hover .card-image img{transform:scale(1.035)}
+.marketing-properties .card-info{padding:24px}
+body.marketing-flow main .marketing-properties .card h2{font-size:clamp(1.5rem,2.2vw,2rem);margin:10px 0 15px;line-height:1.3}
+.marketing-properties .card .location{font-size:.875rem;color:var(--sand);margin-bottom:0}
+.marketing-properties .price{display:block;font-weight:500;margin-top:18px}
+.marketing-properties .facts{margin-bottom:0}
+body.marketing-flow main .valuation-tool .tool-head{display:grid;grid-template-columns:1.1fr 1fr;gap:7%;align-items:end;margin-bottom:36px}
+body.marketing-flow .valuation-form{padding:32px;border-color:#665548;box-shadow:none;background:#2c2621}
+body.marketing-flow main .valuation-form :is(h3,p){color:#f6f4f2}
+body.marketing-flow main .valuation-form .step-intro{color:#c7baae}
+.marketing-flow .progress-label{font-size:.875rem;font-weight:500}
+.marketing-flow .progress-item{color:#c7baae}
+.marketing-flow .progress-dot{font-size:.875rem}
+.marketing-flow .progress{margin-bottom:38px}
+.marketing-flow .valuation-form .field label{font-size:.875rem;font-weight:500;letter-spacing:0;text-transform:none;color:#d8b48e}
+.marketing-flow .valuation-form .consent,.marketing-flow .valuation-form .form-note{font-size:.875rem;color:#c7baae!important}
+.marketing-flow .form-button{font-size:.875rem;font-weight:600;letter-spacing:0;text-transform:none;min-width:0}
+.marketing-flow .form-actions{flex-wrap:wrap}
+.marketing-flow .form-button.primary{background:#dcb181;color:#211d19;border-color:#dcb181}
+.marketing-flow .choice-title{font-size:1rem;font-weight:500;letter-spacing:0;text-transform:none}
+.marketing-flow .choice-body{padding:20px}
+.marketing-flow .subtype span{font-size:1rem}
+.marketing-flow .valuation-form .field :is(input,select){border-radius:4px}
+body.marketing-flow .marketing-previous{padding:0!important}
+.marketing-previous figure{margin:0}
+.marketing-previous img{display:block;width:100%;height:auto;max-height:85svh;object-fit:cover}
+body.marketing-flow footer{padding:44px 0;background:#f6f4f2;color:#625a53;border:0}
+body.marketing-flow footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:25px}
+body.marketing-flow footer img{width:180px;height:auto}
+body.marketing-flow footer p,body.marketing-flow footer small,body.marketing-flow footer nav{font-size:.875rem;color:inherit}
+@media(max-width:850px){.featured-package .marketing-premium-content{padding:26px}body.marketing-flow main .featured-package{grid-template-columns:1fr}.featured-package .marketing-premium-visual{min-height:330px}body.marketing-flow main .valuation-tool .tool-head{grid-template-columns:1fr;gap:22px}}
+@media(max-width:600px){body.marketing-flow main>.marketing-section{padding:22px 0}body.marketing-flow main .marketing-opening{padding-top:40px}body.marketing-flow main .marketing-section h2{font-size:2.2rem}.marketing-photo-hero .hero-message{padding-top:250px;padding-bottom:240px}body.marketing-flow .marketing-card-grid,.marketing-properties .grid{grid-template-columns:1fr}.marketing-stock{margin-top:36px}.marketing-announcement{margin-top:36px!important}.marketing-properties .portfolio>.wrap{width:calc(100% - 36px)}.marketing-properties .card-image{height:240px}.marketing-flow .valuation-form{padding:24px 16px}.marketing-flow .progress-label{font-size:.75rem}.marketing-flow .choice-grid{grid-template-columns:1fr 1fr}.marketing-flow .choice{min-height:140px}.marketing-flow .choice-body{flex-direction:column;gap:10px;padding:16px 8px}.marketing-flow .choice-icon{margin:0}.marketing-flow .form-button{flex:1 1 140px}.marketing-flow .valuation-form .fields{gap:16px}body.marketing-flow footer .wrap{display:block}body.marketing-flow footer nav{margin-top:22px}.marketing-properties .card-info{padding:20px}}
+@media(prefers-reduced-motion:reduce){.marketing-properties .card-image img{transition:none!important}}
+body.marketing-flow main .marketing-opening>.wrap>h2:first-child{font-size:clamp(2.5rem,5.7vw,5.6rem);line-height:1.13;letter-spacing:-.05em;margin-bottom:50px}
+body.marketing-flow main .marketing-prose p{font-size:clamp(1rem,1.45vw,1.2rem);line-height:1.9}
+body.marketing-flow main .marketing-services>.wrap>.section-heading h2{font-size:clamp(2.5rem,5vw,4.6rem)}
+@media(max-width:600px){body.marketing-flow main .marketing-opening>.wrap>h2:first-child{font-size:2.5rem;margin-bottom:32px}body.marketing-flow main .marketing-services>.wrap>.section-heading h2{font-size:2.7rem}body.marketing-flow main .marketing-section h2{font-size:clamp(2rem,4vw,3.35rem)}}
