@@ -1,0 +1,16 @@
+.plan-brand {
+  min-height: 80px;
+  padding-bottom: 22px;
+  background: url("domocil-red.svg") left center / min(230px, 100%) auto no-repeat;
+}
+
+.plan-brand > * {
+  display: none !important;
+}
+
+@media (max-width: 760px) {
+  .plan-brand {
+    min-height: 72px;
+    background-size: min(210px, 100%) auto;
+  }
+}
