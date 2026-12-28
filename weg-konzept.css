@@ -1,0 +1,32 @@
+body.weg-concept .weg-concept-hero{height:auto;min-height:110svh}
+body.weg-concept .hero-message{padding-top:clamp(240px,30svh,360px);padding-bottom:clamp(250px,28svh,340px)}
+body.weg-concept .hero-message h1{max-width:1160px}
+body.weg-concept .hero-message .weg-hero-subline{max-width:900px;font-size:clamp(1.05rem,1.8vw,1.55rem);line-height:1.75}
+body.weg-concept .hero-photo-fade{height:clamp(230px,30svh,350px);min-height:0;background:linear-gradient(180deg,#f6f4f200 0%,#f6f4f230 25%,#f6f4f299 60%,#f6f4f2ed 85%,#f6f4f2 100%)}
+body.weg-concept main>section:not(.verwaltung-hero){padding:32px 0}
+body.weg-concept main>.weg-experience{padding-top:65px}
+.weg-concept .weg-gamechanger+.weg-gamechanger{margin-top:32px}
+body.weg-concept .weg-gamechanger h3>span{display:block;font:inherit;margin-top:8px}
+body.weg-concept .weg-gamechanger p{color:var(--muted);margin-bottom:0}
+.weg-concept .weg-model-grid{display:grid;grid-template-columns:1fr 1fr;gap:7%}
+.weg-concept .weg-model{display:flex;flex-direction:column;align-items:flex-start;border-left:2px solid #ed3436;padding:0 0 0 24px;min-width:0}
+.weg-concept .weg-model h3{font-size:clamp(1.5rem,2.4vw,2.15rem);line-height:1.3;margin-bottom:8px}
+.weg-concept .weg-model-price{font:400 1.25rem/1.5 'Playfair Display',Georgia,serif;color:#f6f4f2;margin-bottom:24px}
+.weg-concept .weg-model p:not(.weg-model-price),.weg-concept .weg-model li{font-size:1rem;line-height:1.8;color:var(--muted)}
+.weg-concept .weg-model strong{color:var(--text);font-weight:600}
+.weg-concept .weg-model h4{font:600 1rem/1.6 'DM Sans',Arial,sans-serif;color:var(--text);margin:14px 0}
+.weg-concept .weg-model h4 span{font-weight:400}
+.weg-concept .weg-model ul{padding-left:20px;margin:0 0 16px}
+.weg-concept .weg-model li{padding-left:4px;margin-bottom:10px}
+.weg-concept .weg-model-link{margin-top:auto;padding-top:20px}
+.weg-concept .weg-price-note{color:var(--muted);font-size:.875rem;line-height:1.6;margin:26px 0 0 26px}
+.weg-concept .weg-switch-steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
+.weg-concept .weg-step-number{display:block;color:#ed3436;font-size:.875rem;letter-spacing:.13em;margin-bottom:20px}
+.weg-concept .weg-switch-steps h3{font-size:1.4rem;line-height:1.4;margin-bottom:16px}
+.weg-concept .weg-switch-steps p{color:var(--muted);font-size:1rem;line-height:1.8;margin-bottom:0}
+body.weg-concept .weg-closing .changeover-note{margin-top:0}
+.weg-concept .weg-closing .architecture-link{flex-shrink:0}
+body.weg-concept footer{background:#211d19;color:#c9c1ba;border:0}
+body.weg-concept .site-back-button{display:none!important}
+@media(max-width:850px){.weg-concept .weg-model-grid{grid-template-columns:1fr;gap:42px}.weg-concept .weg-model-link{margin-top:8px}.weg-concept .weg-switch-steps{gap:24px}.weg-concept .weg-closing .changeover-note{display:block}.weg-concept .weg-closing .architecture-link{margin-top:22px}}
+@media(max-width:600px){body.weg-concept main>section:not(.verwaltung-hero){padding:22px 0}body.weg-concept main>.weg-experience{padding-top:40px}body.weg-concept .hero-message{padding-top:230px;padding-bottom:250px}body.weg-concept .hero-message .weg-hero-subline{font-size:1.1rem;line-height:1.75}body.weg-concept .hero-message h1{overflow-wrap:anywhere;hyphens:auto}.weg-concept .weg-model{padding-left:20px}.weg-concept .weg-switch-steps{grid-template-columns:1fr;gap:30px}.weg-concept .weg-step-number{margin-bottom:14px}.weg-concept .weg-closing .architecture-link{white-space:normal}}

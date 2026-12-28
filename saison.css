@@ -1,0 +1,26 @@
+body .season-banner{position:relative;background:#211d19!important;color:#f8f7f4!important;padding:40px 0!important;--surface-ink:#f8f7f4}
+body .season-banner.season-sand{background:#d9c7af!important;color:#211d19!important;--surface-ink:#211d19}
+body .season-banner>.wrap{width:min(1160px,calc(100% - 64px));margin-inline:auto}
+.season-banner-grid{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:50px;align-items:center}
+.season-banner-copy{border-left:2px solid #ed3436;padding-left:24px}
+body .season-banner h2{font:500 clamp(1.7rem,2.7vw,2.4rem)/1.2 'Playfair Display',Georgia,serif;letter-spacing:-.045em;margin:0 0 18px;color:inherit}
+body .season-banner p{font:400 .95rem/1.8 'DM Sans',Arial,sans-serif;color:inherit;margin:0 0 13px}
+body .season-banner .season-eyebrow{font-size:.65rem;letter-spacing:.13em;color:#ed3436;text-transform:uppercase;margin-bottom:12px}
+body .season-banner .season-price{font-weight:600;font-size:1.15rem;margin-bottom:7px}
+body .season-banner .season-note,body .season-banner .season-date{font-size:.78rem;line-height:1.7}
+body .season-banner .season-date{margin-bottom:0;opacity:.8}
+body .season-text-link{display:inline-block;border:0;border-bottom:1px solid currentColor;padding:0 0 7px;background:none;color:inherit;text-decoration:none;font:500 .9rem/1.6 'DM Sans',Arial,sans-serif;cursor:pointer}
+.season-text-link:hover{color:#ed3436}
+.season-text-link:focus-visible{outline:2px solid #ed3436;outline-offset:6px}
+.season-footer-link{display:inline-block;font-size:.8rem;margin-top:12px;text-underline-offset:5px}
+.inquiry-action-selection{grid-column:1/-1;border-left:2px solid #ed3436;padding:8px 0 8px 22px;margin-bottom:10px}
+.inquiry-action-selection strong{display:block;font-weight:500}.inquiry-action-selection p{margin:8px 0!important;font-size:.95rem!important}.inquiry-action-selection a{font-size:.85rem;text-underline-offset:5px}
+body.newsletter-page{margin:0;background:#f8f7f4;color:#211d19;font:400 16px/1.8 'DM Sans',Arial,sans-serif}
+.newsletter-page .wrap{width:min(1160px,calc(100% - 64px));margin:auto}
+.newsletter-page .newsletter-hero{background:#211d19;color:#f8f7f4;padding:220px 0 90px}
+.newsletter-page h1{font:500 clamp(3rem,6vw,5.5rem)/1.12 'Playfair Display',Georgia,serif;letter-spacing:-.055em;max-width:850px;margin:0 0 30px}
+.newsletter-page .hero-copy>p{max-width:750px}.newsletter-page .eyebrow{color:#ed3436;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase}
+.newsletter-page #newsletter-registration{padding-block:70px}.newsletter-registration-copy{max-width:800px;border-left:2px solid #ed3436;padding-left:24px}
+.newsletter-page h2{font:500 2rem/1.2 'Playfair Display',Georgia,serif;letter-spacing:-.04em}.newsletter-frame{display:block;width:100%;height:850px;border:0;background:#f8f7f4;margin-top:30px}
+.newsletter-page footer{background:#211d19;color:#f8f7f4;padding:35px 0}.newsletter-page footer>.wrap{display:flex;gap:30px;flex-wrap:wrap;justify-content:space-between}.newsletter-page footer a{color:inherit;text-underline-offset:5px}
+@media(max-width:700px){body .season-banner{padding:30px 0!important}body .season-banner>.wrap{width:calc(100% - 36px)}.season-banner-grid{grid-template-columns:minmax(0,1fr);gap:22px}.season-banner-copy{padding-left:20px}.season-banner-action{padding-left:22px}.newsletter-page .wrap{width:calc(100% - 36px)}.newsletter-page .newsletter-hero{padding-top:180px}.newsletter-frame{height:1000px}}

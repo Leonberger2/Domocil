@@ -1,0 +1,21 @@
+/* Targeted refinements: retain all Signature sections and the existing calculation. */
+body.signature-refined{--domocil-red:#ed3436}
+body.signature-refined .signature-process-section{padding:12px 0 24px!important}
+body.signature-refined .signature-process-details{width:min(1180px,calc(100% - 48px));margin:auto;border:0}
+body.signature-refined .signature-process-details>summary{display:list-item;list-style:none;width:fit-content;padding:6px 0;border:0;border-bottom:1px solid currentColor;font:500 1rem/1.6 'DM Sans',sans-serif;cursor:pointer}
+body.signature-refined .signature-process-details>summary::-webkit-details-marker{display:none}
+body.signature-refined .signature-process-details>summary::after{content:' +';margin-left:12px;color:#ed3436}
+body.signature-refined .signature-process-details[open]>summary::after{content:' −'}
+body.signature-refined .signature-process-details>.signature-system{padding:40px 0 15px!important}
+body.signature-refined .signature-process-details>.signature-system>.wrap{width:100%}
+body.signature-refined .measure-row:has(input:checked){box-shadow:inset 2px 0 #ed3436}
+body.signature-refined .measure-row input,body.signature-refined #signature-base-price{accent-color:#ed3436}
+body.signature-refined .service-group li::before{color:#ed3436!important;-webkit-text-fill-color:#ed3436!important}
+body.signature-refined .project-summary-total{border:0;border-left:2px solid #ed3436;padding:12px 0 12px 20px}
+body.signature-refined .process-step:first-child .journey-node,body.signature-refined .journey-link:is(:hover,:focus-visible) .journey-node{border-color:#ed3436!important;box-shadow:none}
+body.signature-refined .signature-journey .process-list::after{background:#ed3436}
+body.signature-refined .signature-contact-line{padding:6px 0 6px 22px;border-left:2px solid #ed3436;margin-top:24px}
+body.signature-refined .signature-contact-link{display:inline-block;padding:0 0 6px;border:0;border-bottom:1px solid currentColor;background:none;border-radius:0;font:500 1rem/1.5 'DM Sans',sans-serif;text-transform:none;letter-spacing:0}
+body.signature-refined .signature-contact-link:hover{--surface-ink:#ed3436!important}
+body.signature-refined :is(a,summary,button,input):focus-visible{outline:2px solid #ed3436;outline-offset:5px}
+@media(max-width:600px){body.signature-refined .signature-process-details{width:calc(100% - 34px)}body.signature-refined .signature-process-details>summary{font-size:.95rem}}
