@@ -1,0 +1,5 @@
+.property-premium-plan{margin-top:18px}
+.property-premium-plan .plan-image-window>img,.property-premium-plan .plan-mini img{filter:saturate(.72) contrast(1.04) brightness(1)!important}
+.property-premium-plan .premium-plan-data h3{margin-top:0}
+.property-premium-plan .plan-feedback p{color:#bfaea0!important}
+@media(max-width:1080px) and (min-width:761px){.property-premium-plan .premium-plan-stage{grid-template-columns:235px 1fr}.property-premium-plan .premium-plan-data{padding:25px 19px}.property-premium-plan .plan-feedback{grid-template-columns:100px 170px 1fr;gap:17px}}
